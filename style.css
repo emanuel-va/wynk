@@ -1,1 +1,29 @@
 /* style.css */
+
+:root {
+    /* colors */
+    --background: #333;
+    --main: #f4f6f8;
+    --secondary: #141618;
+    --detail: #8bccb9;
+    --foreground-0: #ddd;
+    --foreground-1: #aaa;
+    --foreground-2: #777;
+    /* dimensions */
+    --size: 100px;
+    --gap: 10px;
+    --border: 1px;
+}
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: var(--background);
+}
+table, td {
+    border: var(--border) solid;
+}
+table {
+    border-collapse: collapse;
+}
