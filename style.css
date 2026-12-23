@@ -13,17 +13,70 @@
     --size: 100px;
     --gap: 10px;
     --border: 1px;
+    --font: 1rem;
 }
 * {
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
+    font-weight: normal;
+    font-size: var(--font);
 }
 body {
     background-color: var(--background);
 }
-table, td {
-    border: var(--border) solid;
-}
 table {
-    border-collapse: collapse;
+    background-color: var(--secondary);
+    padding: calc(var(--gap) * 2);
+    border-spacing: 0;
+}
+.main-data {
+    padding-left: calc(var(--gap) * 2);
+    padding-bottom: var(--gap);
+}
+.logo-box {
+    padding-right: calc(var(--gap) * 2);
+    border-right: calc(var(--border) * 3) solid var(--detail);
+}
+img {
+    display: block;
+}
+.logo {
+    width: calc(var(--size) * 1);
+}
+h1 {
+    color: var(--foreground-0);
+    font-weight: bold;
+}
+h2, h2 span {
+    font-size: calc(var(--font) * .8);
+    color: var(--foreground-1);
+}
+h3, h3 span, a {
+    font-size: calc(var(--font) * .6);
+    color: var(--foreground-2);
+}
+a {
+    text-decoration: none;
+    color: var(--foreground-1);
+}
+h2 span, h3 span {
+    color: var(--detail);
+}
+.sign-box {
+    padding-bottom: 0;
+}
+.social-box {
+    padding-bottom: 0;
+    text-align: right;
+}
+.social-box a {
+    display: inline-block;
+    vertical-align: middle;
+}
+.social-network {
+    display: block;
+    margin-left: calc(var(--gap) / 2);
+    height: calc(var(--size) * .2);
 }
