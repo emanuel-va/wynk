@@ -1,0 +1,41 @@
+/* style.css */
+
+:root {
+    /* colors */
+    --background: #333;
+    --main: #f4f6f8;
+    --secondary: #141618;
+    --detail: #8bccb9;
+    /* dimensions */
+    --size: 100px;
+    --gap: 10px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: var(--background);
+}
+div {
+    width: calc(var(--size) * 4);
+    padding: calc(var(--gap) * 2) calc(var(--gap) * 4)
+}
+div:first-child {
+    background-color: var(--secondary);
+}
+div:last-child {
+    background-color: var(--main);
+}
+svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+div:first-child svg{
+    fill: var(--main);
+}
+div:last-child svg{
+    fill: var(--secondary);
+}
